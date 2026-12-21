@@ -2744,8 +2744,7 @@ export type ReenqueueChangesetMutationVariables = Exact<{
 export type ReenqueueChangesetMutation = {
   __typename?: "Mutation";
   reenqueueChangeset:
-    | { __typename?: "ExternalChangeset"; id: string }
-    | { __typename?: "HiddenExternalChangeset"; id: string };
+    { __typename?: "ExternalChangeset"; id: string } | { __typename?: "HiddenExternalChangeset"; id: string };
 };
 
 export type MergeChangesetMutationVariables = Exact<{
