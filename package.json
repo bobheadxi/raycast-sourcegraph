@@ -91,6 +91,57 @@
       ]
     },
     {
+      "name": "notificationsInstance",
+      "title": "Notifications",
+      "subtitle": "Sourcegraph",
+      "description": "List and dismiss your notifications on your Sourcegraph instance.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "notifications",
+        "inbox"
+      ],
+      "disabledByDefault": false
+    },
+    {
+      "name": "notificationsMenuBarInstance",
+      "title": "Notifications Menu Bar",
+      "subtitle": "Sourcegraph",
+      "description": "Show your unread notifications on your Sourcegraph instance in the menu bar.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "keywords": [
+        "sourcegraph",
+        "notifications",
+        "menu bar"
+      ],
+      "disabledByDefault": false,
+      "preferences": [
+        {
+          "name": "notificationSource",
+          "title": "Show",
+          "description": "Which notifications to show. Only administrators get administrator notifications.",
+          "type": "dropdown",
+          "required": false,
+          "default": "all",
+          "data": [
+            {
+              "title": "All Notifications",
+              "value": "all"
+            },
+            {
+              "title": "Personal Notifications",
+              "value": "personal"
+            },
+            {
+              "title": "Administrator Notifications",
+              "value": "site"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "manageBatchChangesInstance",
       "title": "Manage Batch Changes",
       "subtitle": "Sourcegraph",
@@ -144,6 +195,55 @@
         "search code",
         "history",
         "recent"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "description": "Your unread notifications on your Sourcegraph instance, such as batch change agents that need your input.",
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "notificationSource",
+          "title": "Show",
+          "description": "Which notifications to show. Only administrators get administrator notifications.",
+          "type": "dropdown",
+          "required": false,
+          "default": "all",
+          "data": [
+            {
+              "title": "All Notifications",
+              "value": "all"
+            },
+            {
+              "title": "Personal Notifications",
+              "value": "personal"
+            },
+            {
+              "title": "Administrator Notifications",
+              "value": "site"
+            }
+          ]
+        },
+        {
+          "name": "showDescriptions",
+          "title": "Display",
+          "label": "Show descriptions",
+          "description": "Show each notification's description after its title.",
+          "type": "checkbox",
+          "required": false,
+          "default": false
+        },
+        {
+          "name": "showTimestamps",
+          "label": "Show timestamps",
+          "description": "Show when each notification last occurred.",
+          "type": "checkbox",
+          "required": false,
+          "default": false
+        }
       ]
     }
   ],

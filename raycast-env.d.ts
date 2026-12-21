@@ -39,6 +39,13 @@ declare namespace Preferences {
 }
   /** Preferences accessible in the `searchHistoryInstance` command */
   export type SearchHistoryInstance = ExtensionPreferences & {}
+  /** Preferences accessible in the `notificationsInstance` command */
+  export type NotificationsInstance = ExtensionPreferences & {}
+  /** Preferences accessible in the `notificationsMenuBarInstance` command */
+  export type NotificationsMenuBarInstance = ExtensionPreferences & {
+  /** Show - Which notifications to show. Only administrators get administrator notifications. */
+  "notificationSource": "all" | "personal" | "site"
+}
   /** Preferences accessible in the `manageBatchChangesInstance` command */
   export type ManageBatchChangesInstance = ExtensionPreferences & {}
   /** Preferences accessible in the `searchDotCom` command */
@@ -50,6 +57,19 @@ declare namespace Preferences {
   export type SearchHistoryDotCom = ExtensionPreferences & {}
 }
 
+declare namespace Preferences {
+  namespace Widgets {
+    export type Notifications = ExtensionPreferences & {
+  /** Show - Which notifications to show. Only administrators get administrator notifications. */
+  "notificationSource": "all" | "personal" | "site",
+  /** Display - Show each notification's description after its title. */
+  "showDescriptions": boolean,
+  /** undefined - Show when each notification last occurred. */
+  "showTimestamps": boolean
+}
+  }
+}
+
 declare namespace Arguments {
   /** Arguments passed to the `deepSearchInstance` command */
   export type DeepSearchInstance = {}
@@ -59,6 +79,10 @@ declare namespace Arguments {
   export type SearchInstance = {}
   /** Arguments passed to the `searchHistoryInstance` command */
   export type SearchHistoryInstance = {}
+  /** Arguments passed to the `notificationsInstance` command */
+  export type NotificationsInstance = {}
+  /** Arguments passed to the `notificationsMenuBarInstance` command */
+  export type NotificationsMenuBarInstance = {}
   /** Arguments passed to the `manageBatchChangesInstance` command */
   export type ManageBatchChangesInstance = {}
   /** Arguments passed to the `searchDotCom` command */

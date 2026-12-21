@@ -112,6 +112,22 @@ or [Sourcegraph Cloud instance](https://sourcegraph.com/docs/cloud).
 
 ![batch changes](metadata/3-batch-change-manage.png)
 
+### Notifications
+
+List your unread notifications on your Sourcegraph instance, such as batch change agents that need your input, and open or dismiss them.
+Use the dropdown to show all notifications, only your own, or only administrator notifications.
+Notifications require Sourcegraph 8.3 or later.
+
+### Notifications Menu Bar
+
+Show your unread notifications in the menu bar. Hold ⌥ to dismiss a notification.
+
+## Widgets
+
+### Notifications
+
+See your unread notifications in Raycast's root search. Add it with Raycast's 'Manage Widgets' command, and use 'Configure Widget' to choose which notifications to show, or to show descriptions and timestamps.
+
 <br />
 
 ## Changelog
