@@ -9,7 +9,7 @@
 </h1>
 
 <p align="center">
-  Deep Search, Code Search, and Batch Changes on <a href="https://about.sourcegraph.com">Sourcegraph</a> with <a href="https://www.raycast.com">Raycast</a>.
+  Deep Search and Code Search on <a href="https://about.sourcegraph.com">Sourcegraph</a> with <a href="https://www.raycast.com">Raycast</a>.
 </p>
 
 <p align="center">
@@ -100,21 +100,9 @@ Get answers to natural language questions about your code with [Deep Search](htt
 
 Browse, view, and manage your recent [Deep Search](#ask-deep-search) conversations.
 
-### Manage Batch Changes
-
-Browse, view, publish, and merge changesets for [batch changes](https://about.sourcegraph.com/batch-changes) straight from Raycast.
-Batch Changes automate large-scale code changes to keep your code up to date, fix critical security issues, and pay down tech debt across all of your repositories.
-
-> [!NOTE]
-> Batch Changes are currently only supported when connected to a [self-hosted Sourcegraph instance](https://sourcegraph.com/docs/admin/deploy)
-or [Sourcegraph Cloud instance](https://sourcegraph.com/docs/cloud).
-> To use this command, you must also enable it in the Raycast Sourcegraph extension preferences.
-
-![batch changes](metadata/3-batch-change-manage.png)
-
 ### Notifications
 
-List your unread notifications on your Sourcegraph instance, such as batch change agents that need your input, and open or dismiss them.
+List your unread notifications on your Sourcegraph instance, and open or dismiss them.
 Use the dropdown to show all notifications, only your own, or only administrator notifications.
 Notifications require Sourcegraph 8.3 or later.
 

@@ -202,7 +202,7 @@
     {
       "name": "notifications",
       "title": "Notifications",
-      "description": "Your unread notifications on your Sourcegraph instance, such as batch change agents that need your input.",
+      "description": "Your unread notifications on your Sourcegraph instance.",
       "interval": "5m",
       "preferences": [
         {
