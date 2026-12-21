@@ -106,7 +106,7 @@ List your unread notifications on your Sourcegraph instance, and open or dismiss
 Use the dropdown to show all notifications, only your own, or only administrator notifications.
 Notifications require Sourcegraph 8.3 or later.
 
-### Notifications Menu Bar
+### Unread Notifications
 
 Show your unread notifications in the menu bar. Hold ⌥ to dismiss a notification.
 

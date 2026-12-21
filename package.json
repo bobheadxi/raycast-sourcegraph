@@ -105,7 +105,7 @@
     },
     {
       "name": "notificationsMenuBarInstance",
-      "title": "Notifications Menu Bar",
+      "title": "Unread Notifications",
       "subtitle": "Sourcegraph",
       "description": "Show your unread notifications on your Sourcegraph instance in the menu bar.",
       "mode": "menu-bar",
