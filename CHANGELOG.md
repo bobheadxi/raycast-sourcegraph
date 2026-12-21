@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [Notifications] - {PR_MERGE_DATE}
 
 - **notifications**: Added a 'Notifications' widget, a 'Notifications' command, and a 'Notifications Menu Bar' command for your unread notifications on your Sourcegraph instance, such as batch change agents that need your input. Each can show all notifications, only your own, or only administrator notifications. Notifications require Sourcegraph 8.3 or later.
 - **deps**: Upgraded to Raycast API v2.
